@@ -1,0 +1,138 @@
+/* src/components/Boleta/BoletaNotas/BoletaNotas.css */
+.boleta-container {
+    animation: fadeIn 0.6s ease;
+}
+
+.boleta-search-card {
+    background: #1a1a1e;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    margin-bottom: 30px;
+}
+
+.boleta-form {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.search-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-group label {
+    color: #9c27b0;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.search-group select {
+    background: #000;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.btn-generate {
+    background: #9c27b0;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-generate:hover { background: #7b1fa2; }
+
+/* Estilo Hoja de Reporte */
+.boleta-report-sheet {
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 3px solid #9c27b0;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.report-title h2 { margin: 0; color: #333; letter-spacing: 1px; }
+.report-title p { margin: 10px 0 0 0; color: #666; font-size: 1.1rem; }
+
+.report-stamp {
+    border: 4px double #9c27b0;
+    color: #9c27b0;
+    padding: 10px 20px;
+    font-weight: 900;
+    transform: rotate(-15deg);
+    height: fit-content;
+    opacity: 0.6;
+}
+
+.boleta-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.boleta-table th {
+    background: #f4f4f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.boleta-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+.course-name { font-weight: bold; color: #2c3e50; }
+
+.nota-cell {
+    text-align: center;
+    font-weight: bold;
+    width: 80px;
+}
+
+.nota-reprobada { color: #d32f2f; background: #ffebee; }
+.nota-aprobada { color: #2e7d32; }
+.nota-vacia { color: #ccc; }
+
+.avg-cell {
+    text-align: center;
+    font-weight: 900;
+    background: #9c27b0;
+    color: white;
+}
+
+.boleta-legend {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+.dot.red { background: #d32f2f; }
+.dot.green { background: #2e7d32; }

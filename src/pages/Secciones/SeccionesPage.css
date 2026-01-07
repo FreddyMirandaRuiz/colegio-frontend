@@ -1,0 +1,83 @@
+/* src/pages/Secciones/SeccionesPage.css */
+.secciones-page-container {
+    padding: 40px 20px;
+    background-color: #121412; /* Fondo oscuro con matiz verdoso muy sutil */
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+.secciones-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.header-icon-badge {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.secciones-header h1 {
+    color: #2ecc71; /* Verde esmeralda claro */
+    font-size: 2.3rem;
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.secciones-header p {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.emerald-accent-bar {
+    height: 4px;
+    width: 80px;
+    background: linear-gradient(90deg, #27ae60, #2ecc71);
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.secciones-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.seccion-form-section {
+    background: #1c1e1c;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #2d322d;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.content-separator {
+    display: flex;
+    align-items: center;
+    margin: 50px 0;
+    color: #444;
+}
+
+.content-separator::before,
+.content-separator::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #333;
+}
+
+.content-separator span {
+    padding: 0 20px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #2ecc71;
+}
+
+.seccion-list-section {
+    background: #1c1e1c;
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #2d322d;
+    margin-bottom: 50px;
+}

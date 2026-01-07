@@ -1,0 +1,101 @@
+/* src/components/Docentes/FormularioDocente/FormularioDocente.css */
+.docente-form-container {
+    padding: 25px;
+    border: 1px solid #17a2b8;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    background-color: #2a2a2a; /* Un gris un poco más suave que el fondo total */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.form-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #17a2b8;
+    font-size: 1.4rem;
+}
+
+.status-message {
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.status-message.success {
+    background-color: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+    border: 1px solid #28a745;
+}
+
+.status-message.error {
+    background-color: rgba(220, 53, 69, 0.2);
+    color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+.form-inputs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.form-inputs-grid input {
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background-color: #1a1a1a;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.form-inputs-grid input:focus {
+    outline: none;
+    border-color: #17a2b8;
+    box-shadow: 0 0 5px rgba(23, 162, 184, 0.5);
+}
+
+.form-inputs-grid input:disabled {
+    background-color: #121212;
+    color: #666;
+    cursor: not-allowed;
+    border: 1px dashed #333;
+}
+
+.form-actions-row {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-docente {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.2s;
+}
+
+.btn-docente:active {
+    transform: scale(0.98);
+}
+
+.btn-info-action {
+    background-color: #17a2b8;
+    color: black;
+}
+
+.btn-edit-warning {
+    background-color: #ffc107;
+    color: black;
+}
+
+.btn-secondary-action {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-docente:hover {
+    filter: brightness(1.1);
+}

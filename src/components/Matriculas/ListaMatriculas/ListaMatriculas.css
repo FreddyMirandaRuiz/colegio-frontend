@@ -1,0 +1,102 @@
+/* src/components/Matriculas/ListaMatriculas/ListaMatriculas.css */
+.lista-matriculas-container {
+    margin-top: 20px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.total-badge {
+    background: #ffc107;
+    color: #000;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.table-wrapper-dark {
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid #444;
+}
+
+.matriculas-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    color: #ddd;
+}
+
+.matriculas-table th {
+    background-color: #ffc107;
+    color: #000;
+    padding: 15px;
+    text-align: left;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.matriculas-table td {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.main-text {
+    font-weight: bold;
+    color: #fff;
+}
+
+.sub-text {
+    color: #777;
+    display: block;
+}
+
+/* Pills de Estado Dinámicos */
+.status-pill {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status-pill.activo { background: rgba(40, 167, 69, 0.2); color: #28a745; border: 1px solid #28a745; }
+.status-pill.finalizado { background: rgba(23, 162, 184, 0.2); color: #17a2b8; border: 1px solid #17a2b8; }
+.status-pill.retirado { background: rgba(220, 53, 69, 0.2); color: #dc3545; border: 1px solid #dc3545; }
+
+.actions-col {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.btn-table-gold {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-table-gold.edit { background-color: #ffc107; color: #000; }
+.btn-table-gold.delete { background-color: #dc3545; color: #fff; }
+.btn-table-gold:hover { filter: brightness(1.2); }
+
+/* Loader */
+.spinner-gold {
+    width: 40px;
+    height: 40px;
+    border: 4px solid rgba(255, 193, 7, 0.1);
+    border-left-color: #ffc107;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

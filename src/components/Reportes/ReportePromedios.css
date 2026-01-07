@@ -1,0 +1,140 @@
+/* src/components/Reportes/ReportePromedios.css */
+.reporte-promedios-container {
+    padding: 10px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.reporte-header h2 {
+    color: #00d2ff;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.reporte-header p {
+    color: #94a3b8;
+    margin: 5px 0 25px 0;
+}
+
+.filtro-reporte-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    margin-bottom: 25px;
+}
+
+.filtro-grid {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.input-group label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #00d2ff;
+    text-transform: uppercase;
+}
+
+.input-group select {
+    background: #0f172a;
+    border: 1px solid #334155;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+}
+
+.btn-generar {
+    background: #00d2ff;
+    color: #082f49;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-generar:hover {
+    background: #38bdf8;
+    box-shadow: 0 0 15px rgba(0, 210, 255, 0.4);
+}
+
+.tabla-reporte-wrapper {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #334155;
+}
+
+.tabla-info-top {
+    padding: 15px 20px;
+    background: rgba(0, 210, 255, 0.1);
+    border-bottom: 1px solid #334155;
+    display: flex;
+    gap: 30px;
+    color: #00d2ff;
+    font-size: 0.9rem;
+}
+
+.tabla-reporte {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-reporte th {
+    padding: 15px;
+    text-align: left;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-transform: uppercase;
+    border-bottom: 2px solid #334155;
+}
+
+.tabla-reporte td {
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.alumno-nombre {
+    color: #f8fafc;
+    font-weight: 500;
+}
+
+.promedio-pill {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.promedio-pill.alto { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+.promedio-pill.bajo { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+
+.badge-estado {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 900;
+}
+
+.badge-estado.success { background: #064e3b; color: #34d399; }
+.badge-estado.danger { background: #7f1d1d; color: #f87171; }
+
+.alerta-reporte {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.alerta-reporte.info { background: rgba(56, 189, 248, 0.1); color: #38bdf8; border: 1px solid #0369a1; }
+.alerta-reporte.error { background: rgba(239, 68, 68, 0.1); color: #f87171; border: 1px solid #991b1b; }
+
+.text-center { text-align: center; }
+.text-muted { color: #64748b; }

@@ -1,0 +1,148 @@
+/* src/components/Asistencia/TomarAsistencia/TomarAsistencia.css */
+.asistencia-card {
+    background: #1a1d23;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    overflow: hidden;
+}
+
+.asistencia-filter-panel {
+    background: #21262d;
+    padding: 25px;
+    border-bottom: 2px solid #00bcd4;
+}
+
+.asistencia-filter-panel h3 {
+    margin: 0 0 20px 0;
+    color: #00bcd4;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.asistencia-filter-form {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.asistencia-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.asistencia-input-group label {
+    font-size: 0.8rem;
+    color: #8b949e;
+    font-weight: 600;
+}
+
+.asistencia-input-group select, 
+.asistencia-input-group input {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    padding: 12px;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+.btn-fetch {
+    background: #00bcd4;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.asistencia-alert {
+    padding: 15px;
+    margin: 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+}
+.asistencia-alert.success { background: rgba(0, 188, 212, 0.1); color: #00bcd4; }
+.asistencia-alert.error { background: rgba(244, 67, 54, 0.1); color: #f44336; }
+
+.table-info-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 25px;
+    align-items: center;
+}
+
+.date-badge {
+    background: #30363d;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #00bcd4;
+}
+
+.asistencia-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.asistencia-table th {
+    background: #21262d;
+    padding: 15px;
+    text-align: left;
+    font-size: 0.8rem;
+    color: #8b949e;
+}
+
+.asistencia-table td {
+    padding: 15px 25px;
+    border-bottom: 1px solid #30363d;
+}
+
+.student-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+}
+
+.student-avatar {
+    width: 35px;
+    height: 35px;
+    background: #00bcd4;
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+}
+
+.asistencia-table select {
+    background: #0d1117;
+    color: white;
+    padding: 8px;
+    border-radius: 4px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-save-row {
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save-row.create { background: #00bcd4; color: #000; }
+.btn-save-row.update { background: #30363d; color: #00bcd4; border: 1px solid #00bcd4; }
+
+.btn-save-row:hover { transform: scale(1.05); }

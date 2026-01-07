@@ -1,0 +1,121 @@
+/* src/components/Secciones/FormularioSeccion/FormularioSeccion.css */
+.seccion-form-card {
+    background-color: #252825;
+    border-right: 4px solid #2ecc71;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.form-emerald-title {
+    color: #2ecc71;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+}
+
+.seccion-form-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 0.85rem;
+    color: #95a5a6;
+    font-weight: 600;
+}
+
+.field input[type="text"],
+.field input[type="number"] {
+    padding: 12px;
+    background-color: #1a1c1a;
+    border: 1px solid #3d443d;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+}
+
+.field input:focus {
+    border-color: #2ecc71;
+    outline: none;
+    box-shadow: 0 0 8px rgba(46, 204, 113, 0.2);
+}
+
+/* Estilo para el Switch Toggle */
+.switch-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.switch-container input { display: none; }
+
+.slider {
+    width: 40px;
+    height: 20px;
+    background-color: #444;
+    border-radius: 20px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background-color: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: 0.3s;
+}
+
+input:checked + .slider { background-color: #2ecc71; }
+input:checked + .slider:before { transform: translateX(20px); }
+
+.label-text { font-size: 0.9rem; color: #fff; }
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-submit {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save { background-color: #2ecc71; color: #0b2b16; }
+.btn-edit { background-color: #ffc107; color: #000; }
+.btn-cancel { background-color: #444; color: white; border-radius: 8px; border: none; cursor: pointer; }
+
+.status-msg {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.status-msg.success { background: rgba(46, 204, 113, 0.1); color: #2ecc71; }
+.status-msg.error { background: rgba(231, 76, 60, 0.1); color: #e74c3c; }
+
+@media (max-width: 768px) {
+    .input-group-main { grid-template-columns: 1fr; }
+}

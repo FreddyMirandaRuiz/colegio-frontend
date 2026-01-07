@@ -1,0 +1,94 @@
+/* src/components/Matriculas/FormularioMatricula/FormularioMatricula.css */
+.matricula-form-card {
+    background-color: #2a2a2a;
+    border-left: 5px solid #ffc107;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.form-gold-title {
+    color: #ffc107;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.matricula-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.select-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.select-group label {
+    font-size: 0.8rem;
+    color: #ffc107;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.select-group select {
+    padding: 12px;
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.select-group select:focus {
+    border-color: #ffc107;
+    outline: none;
+}
+
+.form-actions-full {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-gold-main {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-new { background-color: #ffc107; color: #000; }
+.btn-edit { background-color: #17a2b8; color: #fff; }
+
+.btn-gold-cancel {
+    padding: 12px 30px;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-alert {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.form-alert.success { background: rgba(40, 167, 69, 0.2); color: #28a745; border: 1px solid #28a745; }
+.form-alert.error { background: rgba(220, 53, 69, 0.2); color: #dc3545; border: 1px solid #dc3545; }
+
+.form-loader-gold {
+    color: #ffc107;
+    padding: 20px;
+    text-align: center;
+    font-style: italic;
+}

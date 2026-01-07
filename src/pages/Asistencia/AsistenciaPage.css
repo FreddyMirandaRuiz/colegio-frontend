@@ -1,0 +1,83 @@
+/* src/pages/Asistencia/AsistenciaPage.css */
+.asistencia-page-wrapper {
+    padding: 40px 20px;
+    background-color: #0d1117; /* Fondo oscuro tipo GitHub */
+    background-image: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+    color: #e6edf3;
+    min-height: 100vh;
+}
+
+.asistencia-hero-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.asistencia-title-group h1 {
+    font-size: 2.8rem;
+    color: #00bcd4; /* Cian */
+    margin: 10px 0;
+    font-weight: 850;
+    letter-spacing: -1px;
+}
+
+.asistencia-title-group p {
+    color: #8b949e;
+    font-size: 1.1rem;
+}
+
+.live-indicator {
+    background: rgba(0, 188, 212, 0.1);
+    color: #00bcd4;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border: 1px solid #00bcd4;
+    display: inline-block;
+    animation: blink-soft 2s infinite;
+}
+
+.cyan-glow-divider {
+    height: 2px;
+    width: 150px;
+    background: #00bcd4;
+    margin: 25px auto;
+    box-shadow: 0 0 15px #00bcd4;
+    border-radius: 10px;
+}
+
+.asistencia-container-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    animation: slideUp 0.6s ease-out;
+}
+
+.asistencia-disclaimer {
+    margin-top: 60px;
+    text-align: center;
+    border-top: 1px solid #30363d;
+    padding-top: 20px;
+}
+
+.asistencia-disclaimer p {
+    font-size: 0.85rem;
+    color: #484f58;
+    font-style: italic;
+}
+
+/* Animaciones */
+@keyframes blink-soft {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .asistencia-title-group h1 { font-size: 2rem; }
+}

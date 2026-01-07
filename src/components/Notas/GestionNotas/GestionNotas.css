@@ -1,0 +1,143 @@
+/* src/components/Notas/GestionNotas/GestionNotas.css */
+.gestion-notas-container {
+    animation: fadeIn 0.5s ease;
+}
+
+.notas-filter-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.notas-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-item label {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.filter-item select {
+    background: #0f172a;
+    border: 1px solid #334155;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+.btn-load-notas {
+    background: #2ecc71;
+    color: #052e16;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-load-notas:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+}
+
+.notas-table-wrapper {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #334155;
+}
+
+.notas-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.notas-table th {
+    background: #334155;
+    color: #f8fafc;
+    padding: 15px;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.notas-table td {
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+}
+
+.input-nota {
+    width: 70px;
+    padding: 8px;
+    border-radius: 6px;
+    background: #0f172a;
+    border: 2px solid transparent;
+    color: white;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Colores de notas */
+.nota-roja { border-color: #ef4444; color: #ef4444; }
+.nota-amarilla { border-color: #f59e0b; color: #f59e0b; }
+.nota-verde { border-color: #10b981; color: #10b981; }
+
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-badge.nota-roja { background: rgba(239, 68, 68, 0.1); }
+.status-badge.nota-verde { background: rgba(16, 185, 129, 0.1); }
+
+.btn-save-nota {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save-nota.is-new { background: #10b981; color: white; }
+.btn-save-nota.is-update { background: transparent; border: 1px solid #10b981; color: #10b981; }
+
+.notas-toast {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.notas-warning {
+    background: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+    padding: 10px;
+    border: 1px solid #f59e0b;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.text-center { text-align: center; }

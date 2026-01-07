@@ -1,0 +1,104 @@
+/* src/components/Alumnos/FormularioAlumno/FormularioAlumno.css */
+.form-card {
+  background: #ffffff;
+  border: 1px solid #e3e6f0;
+  border-left: 5px solid #4e73df; /* Color azul institucional */
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+}
+
+.form-title {
+  color: #4e73df;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 1.25rem;
+}
+
+.inputs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  color: #4a4a4a;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #d1d3e2;
+  border-radius: 5px;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4e73df;
+  box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.input-group input:disabled {
+  background-color: #eaecf4;
+  cursor: not-allowed;
+}
+
+.alert-msg {
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.alert-msg.success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badbcc;
+}
+
+.alert-msg.error {
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid #e3e6f0;
+  padding-top: 20px;
+}
+
+.btn-submit {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-submit.save { background-color: #1cc88a; } /* Verde éxito */
+.btn-submit.edit { background-color: #f6c23e; } /* Amarillo edición */
+.btn-submit:hover { opacity: 0.9; }
+
+.btn-cancel {
+  padding: 10px 25px;
+  background-color: #858796;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

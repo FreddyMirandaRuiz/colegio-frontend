@@ -1,0 +1,138 @@
+/* src/components/Reportes/ReporteDesaprobados.css */
+.reporte-danger-container {
+    animation: slideUp 0.4s ease-out;
+}
+
+.danger-header {
+    margin-bottom: 25px;
+}
+
+.danger-icon-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.warning-symbol {
+    font-size: 2.5rem;
+    filter: drop-shadow(0 0 10px rgba(255, 77, 77, 0.4));
+}
+
+.danger-header h2 {
+    color: #ff4d4d;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.danger-header p { color: #888; margin: 5px 0 0 0; }
+
+.danger-filter-card {
+    background: #2a1a1a; /* Fondo con tinte rojizo */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #4a2222;
+    margin-bottom: 20px;
+}
+
+.danger-form {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.danger-input {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.danger-input label {
+    font-size: 0.75rem;
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+.danger-input select {
+    background: #1a0f0f;
+    border: 1px solid #632a2a;
+    padding: 10px;
+    color: #ffb3b3;
+    border-radius: 4px;
+}
+
+.btn-danger-search {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-danger-search:hover {
+    background: #ff1a1a;
+    box-shadow: 0 0 15px rgba(255, 77, 77, 0.3);
+}
+
+.danger-alert-box {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    border-left: 5px solid;
+}
+
+.danger-alert-box.warning { background: rgba(255, 77, 77, 0.1); color: #ff4d4d; border-color: #ff4d4d; }
+.danger-alert-box.success { background: rgba(76, 175, 80, 0.1); color: #4CAF50; border-color: #4CAF50; }
+
+.danger-results-area {
+    background: #1e1e1e;
+    border-radius: 12px;
+    border: 1px solid #333;
+    overflow: hidden;
+}
+
+.danger-table-header {
+    background: #252525;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+.count-tag {
+    background: #ff4d4d;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.danger-table { width: 100%; border-collapse: collapse; }
+.danger-table th { padding: 15px; text-align: left; color: #666; font-size: 0.8rem; text-transform: uppercase; }
+.danger-table td { padding: 15px; border-bottom: 1px solid #2a2a2a; }
+
+.danger-student-name { color: #eee; font-weight: 500; }
+.danger-score { color: #ff4d4d; font-family: 'Courier New', monospace; font-size: 1.2rem; font-weight: bold; }
+
+.danger-status-badge {
+    background: rgba(255, 77, 77, 0.2);
+    color: #ff4d4d;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.center { text-align: center; }
+.dim { color: #444; }
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

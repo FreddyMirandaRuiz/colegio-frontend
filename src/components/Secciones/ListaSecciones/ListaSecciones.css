@@ -1,0 +1,115 @@
+/* src/components/Secciones/ListaSecciones/ListaSecciones.css */
+.lista-secciones-wrapper {
+    margin-top: 10px;
+}
+
+.lista-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.count-badge {
+    background: #2ecc71;
+    color: #0b2b16;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.secciones-table-dark {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px; /* Espaciado entre filas */
+}
+
+.secciones-table-dark th {
+    background-color: transparent;
+    color: #2ecc71;
+    text-align: left;
+    padding: 12px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #333;
+}
+
+.secciones-table-dark tbody tr {
+    background-color: #242424;
+    transition: 0.3s;
+}
+
+.secciones-table-dark td {
+    padding: 15px;
+}
+
+.secciones-table-dark tr:hover {
+    background-color: #2a2a2a;
+    transform: scale(1.005);
+}
+
+/* Efecto para filas inactivas */
+.row-inactive {
+    opacity: 0.6;
+    filter: grayscale(0.5);
+}
+
+.id-field { color: #555; font-family: monospace; }
+.name-field { color: #fff; font-size: 1.05rem; }
+
+.grado-pill {
+    background: #333;
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    border: 1px solid #444;
+}
+
+/* Status Tags */
+.status-tag {
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+.status-tag.active { background: rgba(46, 204, 113, 0.2); color: #2ecc71; }
+.status-tag.inactive { background: rgba(108, 117, 125, 0.2); color: #adb5bd; }
+
+.actions-cell {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-table {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.btn-table.edit { background-color: #ffc107; color: #000; }
+.btn-table.delete { background-color: #e74c3c; color: #fff; }
+
+/* Loader Emerald */
+.spinner-emerald {
+    width: 30px;
+    height: 30px;
+    border: 3px solid rgba(46, 204, 113, 0.1);
+    border-top: 3px solid #2ecc71;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 0 auto 10px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.empty-secciones {
+    text-align: center;
+    padding: 40px;
+    color: #7f8c8d;
+    border: 2px dashed #333;
+    border-radius: 10px;
+}

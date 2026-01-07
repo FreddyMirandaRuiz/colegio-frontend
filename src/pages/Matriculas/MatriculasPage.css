@@ -1,0 +1,81 @@
+/* src/pages/Matriculas/MatriculasPage.css */
+.matriculas-page-container {
+    padding: 40px 20px;
+    background-color: #121212;
+    color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.matriculas-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header-icon-box {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px rgba(255, 193, 7, 0.3);
+}
+
+.matriculas-header h1 {
+    color: #ffc107; /* Dorado/Ámbar sugerido */
+    font-size: 2.3rem;
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.matriculas-header p {
+    color: #888;
+    font-size: 1.1rem;
+    margin-top: 8px;
+}
+
+.gold-accent-bar {
+    height: 3px;
+    width: 100px;
+    background: linear-gradient(90deg, transparent, #ffc107, transparent);
+    margin: 20px auto;
+}
+
+.matriculas-content-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-wrapper-card {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #333;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+.visual-divider {
+    display: flex;
+    align-items: center;
+    margin: 50px 0;
+    color: #666;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.visual-divider::before, .visual-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #333;
+}
+
+.visual-divider span {
+    padding: 0 25px;
+}
+
+.list-wrapper-card {
+    background: #1e1e1e;
+    border-radius: 16px;
+    padding: 25px;
+    border: 1px solid #333;
+    margin-bottom: 50px;
+}

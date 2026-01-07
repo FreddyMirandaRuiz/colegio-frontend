@@ -1,0 +1,84 @@
+/* src/pages/Horarios/HorariosPage.css */
+.horarios-page-container {
+    padding: 40px 20px;
+    background-color: #1a1c1e; /* Gris oscuro azulado */
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.horarios-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.header-icon-circle {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.horarios-header h1 {
+    color: #007bff; /* Azul Eléctrico */
+    font-size: 2.2rem;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.horarios-header p {
+    color: #94a3b8; /* Slate gray */
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.blue-accent-line {
+    height: 4px;
+    width: 60px;
+    background-color: #007bff;
+    margin: 20px auto;
+    border-radius: 2px;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+.horarios-main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-card-container {
+    background: #24272b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+}
+
+.schedule-divider {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.schedule-divider::before,
+.schedule-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #334155;
+}
+
+.divider-text {
+    padding: 0 20px;
+    color: #007bff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.list-card-container {
+    background: #24272b;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #334155;
+    margin-bottom: 40px;
+}

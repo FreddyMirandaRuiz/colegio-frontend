@@ -1,0 +1,63 @@
+/* src/pages/Docentes/DocentesPage.css */
+.docentes-main-container {
+    padding: 40px 20px;
+    background-color: #1a1c1e; /* Fondo oscuro moderno */
+    color: #e1e1e1;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.docentes-page-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.docentes-page-header h1 {
+    color: #17a2b8; /* Color Cian Institucional */
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.underline {
+    height: 4px;
+    width: 60px;
+    background-color: #17a2b8;
+    margin: 0 auto 15px;
+    border-radius: 2px;
+}
+
+.subtitle {
+    color: #a0a0a0;
+    font-size: 1rem;
+}
+
+.docentes-form-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #25282c;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.custom-divider {
+    margin: 40px auto;
+    max-width: 1100px;
+    border-top: 1px solid #3d4248;
+}
+
+.docentes-list-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Animación de entrada suave */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.docentes-main-container {
+    animation: fadeIn 0.5s ease-out;
+}

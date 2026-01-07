@@ -1,0 +1,148 @@
+/* src/pages/MenuPrincipal.css */
+
+.menu-page {
+  background-color: #0f172a;
+  min-height: 100vh;
+  color: #f1f5f9;
+}
+
+.menu-header {
+  background-color: #1e293b;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #334155;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  width: 100%; 
+  max-width: 1400px; 
+  margin: 0 auto; 
+  padding: 0 2rem; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-icon { font-size: 2rem; }
+
+.brand h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.version {
+  font-size: 0.8rem;
+  background: #334155;
+  padding: 2px 8px;
+  border-radius: 10px;
+  color: #94a3b8;
+}
+
+.btn-salir {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-salir:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+}
+
+.menu-container {
+  width: 100%; 
+  max-width: 1400px; 
+  margin: 0 auto;
+  padding: 40px 2rem; 
+}
+
+.menu-section {
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #64748b;
+  margin-bottom: 20px;
+  border-left: 3px solid #334155;
+  padding-left: 15px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Tarjetas */
+.menu-card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #334155;
+}
+
+.menu-card:hover {
+  background-color: #273549;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.card-main {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.card-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #f8fafc;
+}
+
+.card-link {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 4px;
+  display: block;
+}
+
+.menu-card:hover .card-link {
+  color: #38bdf8;
+}
+
+/* Responsivo */
+@media (max-width: 640px) {
+  .menu-grid { grid-template-columns: 1fr; }
+  .header-content { flex-direction: column; gap: 20px; }
+}

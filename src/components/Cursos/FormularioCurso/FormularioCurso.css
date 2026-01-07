@@ -1,0 +1,100 @@
+/* src/components/Cursos/FormularioCurso/FormularioCurso.css */
+.curso-form-card {
+    background-color: #252525;
+    border: 1px solid #6f42c1; /* Borde Púrpura */
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.form-heading {
+    color: #6f42c1;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.form-feedback {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.form-feedback.success {
+    background-color: rgba(40, 167, 69, 0.15);
+    color: #28a745;
+    border: 1px solid #28a745;
+}
+
+.form-feedback.error {
+    background-color: rgba(220, 53, 69, 0.15);
+    color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+.top-inputs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+}
+
+.input-box.credits {
+    flex: 1;
+}
+
+.input-box label {
+    font-size: 0.85rem;
+    color: #999;
+    margin-bottom: 6px;
+}
+
+.input-box input, .input-box textarea {
+    background-color: #1a1a1a;
+    border: 1px solid #444;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-box input:focus, .input-box textarea:focus {
+    outline: none;
+    border-color: #6f42c1;
+}
+
+.form-footer {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn-submit {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.btn-primary { background-color: #6f42c1; color: white; }
+.btn-warn { background-color: #ffc107; color: black; }
+.btn-cancel-dark {
+    padding: 12px 25px;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-submit:active { transform: scale(0.98); }

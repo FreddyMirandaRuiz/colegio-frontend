@@ -1,0 +1,133 @@
+/* src/components/Periodos/FormularioPeriodo/FormularioPeriodo.css */
+.periodo-form-container {
+    background-color: #1e1b18;
+    padding: 10px;
+}
+
+.form-amber-title {
+    color: #ff9800;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.periodo-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-box label {
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+}
+
+.input-box input {
+    background: #2a2622;
+    border: 1px solid #444;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #ff9800;
+    outline: none;
+    box-shadow: 0 0 10px rgba(255, 152, 0, 0.1);
+}
+
+/* Switch Toggle Custom */
+.toggle-box {
+    flex-direction: row !important;
+    align-items: center;
+    gap: 15px !important;
+    padding-top: 10px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 24px;
+}
+
+.switch input { display: none; }
+
+.slider-amber {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #444;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.slider-amber:before {
+    position: absolute;
+    content: "";
+    height: 18px; width: 18px;
+    left: 3px; bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider-amber { background-color: #ff9800; }
+input:checked + .slider-amber:before { transform: translateX(22px); }
+
+.status-label { font-size: 0.9rem; color: #ff9800; font-weight: 600; }
+
+.actions-area {
+    grid-column: span 2;
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.btn-periodo {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-primary { background-color: #ff9800; color: #1e1b18; }
+.btn-warn { background-color: #ffc107; color: #000; }
+
+.btn-cancel-flat {
+    background: transparent;
+    color: #888;
+    border: 1px solid #444;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.notification-bar {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+.notification-bar.success { background: rgba(76, 175, 80, 0.1); color: #4caf50; border: 1px solid #4caf50; }
+.notification-bar.error { background: rgba(244, 67, 54, 0.1); color: #f44336; border: 1px solid #f44336; }
+
+@media (max-width: 600px) {
+    .periodo-form-grid > * { grid-column: span 2; }
+}
